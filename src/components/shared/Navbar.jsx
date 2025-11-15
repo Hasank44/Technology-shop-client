@@ -3,7 +3,7 @@ import { MdAccountCircle, MdMenuOpen, MdOutlineClose } from "react-icons/md";
 import Sidebar from "./Sidebar";
 import { Link, useNavigate } from "react-router";
 import { PiShoppingCartFill } from "react-icons/pi";
-import logo from "../../assets/image/TECNOlogyshop.png";
+import logo from "../../assets/image/logo.png";
 import axios from "axios";
 import { useDispatch, useSelector } from "react-redux";
 import { setUser } from "@/redux/userSlice";
